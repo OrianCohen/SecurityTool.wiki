@@ -3,7 +3,7 @@ How to connect your project with Heroku ``
 **Steps:**
 Make sure to follow those steps before commit and push to Github.
 1. `pip install gunicorn`
-2. Add file name "Procfile" with no extension and write inside this file: web: gunicorn --bind 0.0.0.0:$PORT main:app
+2. Add file name "Procfile" with no extension and write inside this file: "web: gunicorn --bind 0.0.0.0:$PORT main:app"
 3. `pip freeze > requirements.txt`
 
 
